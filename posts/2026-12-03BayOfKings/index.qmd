@@ -1,7 +1,7 @@
 ---
 title: "Bay of Kings"
 author: "Jose M Sallan"
-date: "2026-11-14"
+date: "2026-12-03"
 categories: [1983, Steve Hackett]
 ---
 
